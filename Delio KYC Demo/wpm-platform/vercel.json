@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build:embed && npm run build",
+  "rewrites": [
+    { "source": "/api/alloy/:path*", "destination": "/api/alloy/[...path]" },
+    { "source": "/api/interro/:path*", "destination": "/api/interro/[...path]" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}

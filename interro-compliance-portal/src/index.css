@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Interro brand theme (green scheme). See interro-branding skill. */
+@theme {
+  --color-interro: #123524;
+  --color-interro-hover: #0c2418;
+  --color-interro-soft: #e6f0ea;
+  --color-accent: #339966;
+  --color-accent-soft: #eef7f1;
+  --color-gold: #ffc72c;
+
+  --font-sans: 'Aptos', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f6f8f7;
+  color: #18181b;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
